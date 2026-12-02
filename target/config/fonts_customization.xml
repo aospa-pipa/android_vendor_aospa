@@ -1135,23 +1135,26 @@
   <alias name="op-sans-medium" to="op-sans" weight="500" />
 
   <family customizationType="new-named-family" name="opposans">
-    <font weight="100" style="normal">OppoSans-En-Regular.ttf
+    <font weight="100" style="normal">OPPOSans-Hans-Regular.ttf
       <axis tag="wght" stylevalue="200" />
     </font>
-    <font weight="300" style="normal">OppoSans-En-Regular.ttf
+    <font weight="200" style="normal">OPPOSans-Hans-Regular.ttf
+      <axis tag="wght" stylevalue="200" />
+    </font>
+    <font weight="300" style="normal">OPPOSans-Hans-Regular.ttf
       <axis tag="wght" stylevalue="350" />
     </font>
-    <font weight="400" style="normal">OppoSans-En-Regular.ttf
+    <font weight="400" style="normal">OPPOSans-Hans-Regular.ttf
       <axis tag="wght" stylevalue="550" />
     </font>
-    <font weight="500" style="normal">OppoSans-En-Regular.ttf
+    <font weight="500" style="normal">OPPOSans-Hans-Regular.ttf
       <axis tag="wght" stylevalue="650" />
     </font>
-    <font weight="700" style="normal">OppoSans-En-Regular.ttf
-      <axis tag="wght" stylevalue="800" />
+    <font weight="600" style="normal">OPPOSans-Hans-Regular.ttf
+      <axis tag="wght" stylevalue="700" />
     </font>
-    <font weight="900" style="normal">OppoSans-En-Regular.ttf
-      <axis tag="wght" stylevalue="900" />
+    <font weight="700" style="normal">OPPOSans-Hans-Regular.ttf
+      <axis tag="wght" stylevalue="700" />
     </font>
   </family>
   <alias name="opposans-medium" to="opposans" weight="500" />
